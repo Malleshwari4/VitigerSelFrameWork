@@ -33,6 +33,9 @@ public class CreateOrgwithIndustryTypeDataProvidertest {
 		wlib.waitForPageToLoad(driver);
 		
 		driver.manage().window().maximize();
+		String b=System.getProperty("browser");
+		System.out.println(b);
+		String env= System.getProperty("env","qa");
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
 		driver.get("http://localhost:8888");
 		driver.findElement(By.xpath("//input[@name='user_name']")).sendKeys("admin");
