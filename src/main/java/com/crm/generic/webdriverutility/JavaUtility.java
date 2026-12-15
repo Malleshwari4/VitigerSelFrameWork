@@ -28,5 +28,6 @@ public class JavaUtility {
 	    String  reqDate= sdf.format(cal.getTime());
 	    return reqDate;		
 	}
+	
 
 }
