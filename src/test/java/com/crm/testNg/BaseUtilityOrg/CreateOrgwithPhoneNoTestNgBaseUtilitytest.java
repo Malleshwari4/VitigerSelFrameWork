@@ -17,7 +17,7 @@ import com.crm.generic.fileutility.ExcelUtility;
 import com.crm.generic.webdriverutility.JavaUtility;
 @Listeners(com.crm.Listenerutility.ListenerExtentReports.class)
 public class CreateOrgwithPhoneNoTestNgBaseUtilitytest extends BaseClass {
-	@Test
+	@Test(retryAnalyzer = com.crm.Listenerutility.IRetryAnalizer.class)
 	public void CreateOrg() throws EncryptedDocumentException, IOException {
 		
 

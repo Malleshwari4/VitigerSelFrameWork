@@ -26,7 +26,7 @@ import com.crm.generic.webdriverutility.WebDriverUtility;
 @Listeners(com.crm.Listenerutility.ListenerExtentReports.class)
 public class CreateOrgwithIndustryAndTypeBaseUtilitytest extends BaseClass {
 
-	@Test
+	@Test(retryAnalyzer = com.crm.Listenerutility.IRetryAnalizer.class)
 	public void CreateOrg() throws EncryptedDocumentException, IOException {
 
 		HomePage hp = new HomePage(driver);
