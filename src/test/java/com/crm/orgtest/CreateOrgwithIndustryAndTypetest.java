@@ -74,7 +74,7 @@ public class CreateOrgwithIndustryAndTypetest {
 			 if(industy_Name.contains(OrgName)) {
 					System.out.println("industry Added Sussessfully");
 				}else {
-					System.out.println("industry not Created ");
+					System.out.println("industry not Created ");   
 				}
 			 String type_name=driver.findElement(By.id("dtlview_Type")).getText();
 			 if(industy_Name.contains(OrgName)) {
@@ -86,10 +86,5 @@ public class CreateOrgwithIndustryAndTypetest {
 			driver.quit();
 		}
 		}
-
-
-
-
-
 
 
